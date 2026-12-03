@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on beginner Python projects and improving my GitHub profile  <br>👯 I’m looking to collaborate on beginner-friendly open source and learning projects  <br>🤝 I’m looking for help with open source contributions and problem solving  <br>🌱 I’m currently learning Python, Data Structures, and Web Development basics  <br>💬 Ask me about Python basics, college tech life, and learning resources  <br>⚡ Fun fact: I love learning new tech skills and growing step by step 🚀
+🔭 I’m currently working on beginner ML projects and improving my GitHub profile  <br>👯 I’m looking to collaborate on beginner-friendly open source and learning projects  <br>🤝 I’m looking for help with open source contributions and problem solving  <br>🌱 I’m currently learning AIML, Data Structures, and Web Development basics  <br>💬 Ask me about Python basics, college tech life, and learning resources  <br>⚡ Fun fact: I love learning new tech skills and growing step by step 🚀
 
 
 ## 🌐 Socials:
